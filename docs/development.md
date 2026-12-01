@@ -58,7 +58,7 @@ The app has to be installed for the repository at <https://pre-commit.ci>. Witho
 
 ### Dependabot
 
-`.github/dependabot.yml` checks three ecosystems weekly:
+`.github/dependabot.yml` checks three ecosystems weekly and puts all their updates into one PR:
 
 - `uv` at `/`: everything in `uv.lock`, including the verifier's pyjwt.
 - `github-actions` at `/`: every `uses:` in the workflows.
